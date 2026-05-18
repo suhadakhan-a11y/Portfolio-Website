@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suhada Khan | Project Coordinator & Business Analyst</title>
+  <meta name="description" content="Suhada Khan portfolio - Project Coordinator, Business Analyst, Agile and Scrum professional based in Gurgaon, India.">
+  <meta name="keywords" content="Suhada Khan, Project Coordinator, Business Analyst, Agile, Scrum, PMO, Gurgaon, Portfolio">
+  <meta name="author" content="Suhada Khan">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f9fc;
+      --surface-2: #eef3fb;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #0b2a6f;
+      --primary-2: #1d4ed8;
+      --border: #dbe3f0;
+      --success: #0f766e;
+      --shadow: 0 14px 40px rgba(11, 42, 111, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container { width: min(1120px, 92vw); margin: 0 auto; }
+    .section { padding: 84px 0; }
+    .section-title { font-size: clamp(1.6rem, 2.4vw, 2.2rem); margin: 0 0 10px; }
+    .section-subtitle { color: var(--muted); margin: 0 0 36px; max-width: 780px; }
+
+    .navbar {
+      position: sticky; top: 0; z-index: 999;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.92);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0;
+    }
+    .brand { font-weight: 800; color: var(--primary); letter-spacing: 0.2px; }
+    .nav-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .hero {
+      padding: 96px 0 64px;
+      background: linear-gradient(180deg, #fff 0%, #f9fbff 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 12px;
+      background: #e9f0ff;
+      color: var(--primary);
+      border-radius: 999px;
+      font-size: 0.86rem; font-weight: 600;
+    }
+    h1 { font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1.15; margin: 16px 0 14px; }
+    .hero p { color: var(--muted); font-size: 1.06rem; margin: 0 0 30px; max-width: 760px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      text-decoration: none; border-radius: 10px; padding: 12px 18px; font-weight: 600;
+      border: 1px solid transparent; transition: transform .2s ease, box-shadow .2s ease;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--primary); color: #fff; box-shadow: var(--shadow); }
+    .btn-primary:hover { background: #0a235d; }
+    .btn-outline { border-color: var(--primary); color: var(--primary); background: #fff; }
+
+    .hero-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+    .metric { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+    .metric strong { display: block; color: var(--primary); font-size: 1.12rem; }
+    .metric span { color: var(--muted); font-size: 0.86rem; }
+
+    .card-grid { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .card h3, .card h4 { margin-top: 0; margin-bottom: 8px; }
+    .muted { color: var(--muted); }
+
+    .tag-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tag {
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .timeline { display: grid; gap: 16px; }
+    .timeline-item {
+      border-left: 3px solid var(--primary);
+      padding: 0 0 0 16px;
+      background: linear-gradient(90deg, #f6f9ff 0%, #fff 35%);
+    }
+
+    .list { padding-left: 18px; margin: 10px 0 0; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    form { display: grid; gap: 12px; }
+    input, textarea {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid var(--border); font: inherit;
+      background: #fff;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0;
+      color: var(--muted);
+      font-size: .92rem;
+      background: #fbfcff;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    [data-reveal].show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 940px) {
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+      .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .card-grid { grid-template-columns: 1fr; }
+      .section { padding: 66px 0; }
+      .hero { padding-top: 78px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">Suhada Khan</div>
+      <nav class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div data-reveal>
+        <span class="eyebrow">Gurgaon, India • Open to opportunities</span>
+        <h1>Suhada Khan</h1>
+        <h2 style="margin-top:0;color:var(--primary);font-size:1.2rem;font-weight:700;">Project Coordinator | Business Analyst | Agile & Scrum Professional</h2>
+        <p>Detail-oriented professional specializing in project coordination, Agile execution, stakeholder communication, and business analysis. I support end-to-end delivery through sprint planning, structured documentation, KPI tracking, and cross-functional collaboration to drive predictable business outcomes.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#" aria-label="Download Resume">Download Resume</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+          <a class="btn btn-outline" href="#projects">View Projects</a>
+        </div>
+      </div>
+      <aside class="hero-card" data-reveal>
+        <h3 style="margin:0 0 8px;">Professional Highlights</h3>
+        <p class="muted" style="margin:0;">Project lifecycle support from requirement gathering to deployment with Agile governance, SDLC alignment, and reporting excellence.</p>
+        <div class="metrics">
+          <div class="metric"><strong>Agile Delivery</strong><span>Sprint planning, ceremonies, backlog flow</span></div>
+          <div class="metric"><strong>Business Analysis</strong><span>SRS, workflows, requirements, reporting</span></div>
+          <div class="metric"><strong>PMO Support</strong><span>KPI, risks, dependencies, timelines</span></div>
+          <div class="metric"><strong>Stakeholders</strong><span>Cross-functional communication & alignment</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container" data-reveal>
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Detail-oriented and analytical professional with hands-on experience in project coordination, Agile methodologies, business analysis, stakeholder communication, and documentation. Skilled in Jira, ClickUp, Excel reporting, sprint planning, KPI tracking, SRS documentation, and cross-functional collaboration. Experienced in supporting end-to-end project lifecycle activities from requirement gathering to deployment while ensuring timely delivery and process improvement.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section" style="background: var(--surface);">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Core Skills & Tools</h2>
+      <p class="section-subtitle">ATS-friendly competency mapping aligned with project operations, business analysis, and Agile delivery roles.</p>
+      <div class="card-grid">
+        <article class="card"><h4>Project & Agile</h4><div class="tag-row"><span class="tag">Project Coordination</span><span class="tag">Agile & Scrum</span><span class="tag">Sprint Planning</span><span class="tag">SDLC</span><span class="tag">Workflow Management</span><span class="tag">Risk Tracking</span></div></article>
+        <article class="card"><h4>Business & PMO</h4><div class="tag-row"><span class="tag">Business Analysis</span><span class="tag">PMO Support</span><span class="tag">Requirement Gathering</span><span class="tag">Stakeholder Management</span><span class="tag">KPI Tracking</span><span class="tag">Dashboard Reporting</span><span class="tag">Process Optimization</span><span class="tag">Documentation</span></div></article>
+        <article class="card"><h4>Tools & Platforms</h4><div class="tag-row"><span class="tag">Jira</span><span class="tag">ClickUp</span><span class="tag">Asana</span><span class="tag">Smartsheet</span><span class="tag">MS Project</span><span class="tag">Excel</span><span class="tag">Google Sheets</span><span class="tag">Canva</span><span class="tag">Figma</span><span class="tag">Lucidchart</span><span class="tag">Draw.io</span><span class="tag">SQL</span><span class="tag">Python</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="card timeline-item">
+          <h3>Project Management Associate</h3>
+          <p class="muted"><strong>Rancho Labs (IIT Delhi)</strong> | Gurgaon | 2025 – Present</p>
+          <ul class="list">
+            <li>Coordinated end-to-end project lifecycle from requirement gathering to deployment.</li>
+            <li>Managed sprint planning, backlog tracking, and stakeholder coordination using Jira and ClickUp.</li>
+            <li>Facilitated Agile/Scrum ceremonies and cross-team alignment.</li>
+            <li>Prepared SRS documents, dashboards, reports, and workflow documentation.</li>
+            <li>Tracked KPIs, risks, dependencies, timelines, and supported SDLC governance.</li>
+          </ul>
+        </article>
+        <article class="card timeline-item">
+          <h3>Growth Associate Intern</h3>
+          <p class="muted"><strong>Rancho Labs (IIT Delhi)</strong> | Gurgaon | 2025</p>
+          <ul class="list">
+            <li>Assisted in business analysis and workflow documentation.</li>
+            <li>Supported project coordination and reporting tasks.</li>
+            <li>Conducted Excel-based analysis and maintained project documentation.</li>
+            <li>Participated in Agile discussions and sprint tracking.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section" style="background: var(--surface);">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Projects</h2>
+      <div class="card-grid">
+        <article class="card" style="grid-column: span 2;">
+          <h3>EduLink – Attendance & Quiz Management System</h3>
+          <p class="muted">Web-based attendance and quiz platform with automated reporting, requirement mapping, and structured coordination under Agile workflow.</p>
+          <ul class="list">
+            <li>Defined project overview and workflow documentation across departments.</li>
+            <li>Supported requirement gathering and sprint-level execution planning.</li>
+            <li>Maintained reporting artifacts and communication for stakeholders.</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Agile Collaboration</span><span class="tag">Requirement Analysis</span><span class="tag">Reporting Automation</span><span class="tag">Stakeholder Communication</span></div>
+        </article>
+        <article class="card">
+          <h4>Dashboard Snapshot</h4>
+          <p class="muted">KPI-driven project visibility with timeline, ownership, and risk indicators for management reporting.</p>
+          <div class="metric"><strong>Mockup Panel</strong><span>Progress, blockers, milestone tracking</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="section">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Certifications</h2>
+      <div class="card-grid">
+        <article class="card"><h4>Professional Certificate in Agile & Scrum</h4><p class="muted">Udemy</p></article>
+        <article class="card"><h4>Certified Professional in Project Management (CPPM)</h4><p class="muted">Udemy</p></article>
+        <article class="card"><h4>AI/ML Jr. Telecom Data Analyst</h4><p class="muted">NCVET</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section" style="background: var(--surface);">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Education</h2>
+      <div class="card-grid">
+        <article class="card"><h4>B.Tech in Computer Engineering</h4><p class="muted">Ganpat University (2025)</p></article>
+        <article class="card"><h4>Diploma in Computer Engineering</h4><p class="muted">Ganpat University (2022)</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container" data-reveal>
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <article class="card">
+          <p><strong>Location:</strong> Gurgaon, India</p>
+          <p><strong>Email:</strong> <a href="mailto:suhadakhan2022@gmail.com">suhadakhan2022@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919101236181">+91 9101236181</a></p>
+          <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/suhada-khan</a></p>
+          <a class="btn btn-primary" href="#" style="margin-top:8px;">Download Resume</a>
+        </article>
+        <article class="card">
+          <form>
+            <input type="text" placeholder="Your Name" aria-label="Your Name" required>
+            <input type="email" placeholder="Your Email" aria-label="Your Email" required>
+            <input type="text" placeholder="Subject" aria-label="Subject">
+            <textarea placeholder="Your Message" aria-label="Your Message" required></textarea>
+            <button type="submit" class="btn btn-primary" style="width: fit-content;">Send Message</button>
+          </form>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Suhada Khan • Project Coordination • Business Analysis • Agile Operations</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+
+    document.querySelector('form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you! Your message has been recorded.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
